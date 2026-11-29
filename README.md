@@ -1,17 +1,54 @@
-# myfifth_app
+# Flutter Developer Internship – Task 5
 
-A new Flutter project.
+## Personal Portfolio App UI
 
-## Getting Started
+### Project Description
+This project is a Personal Portfolio Mobile Application developed using Flutter and Dart. It showcases personal information, professional skills, projects, and contact details through a modern and attractive user interface.
 
-This project is a starting point for a Flutter application.
+### Features
+- Home Screen with profile information
+- About Me section
+- Skills section (Flutter, Dart, Firebase, UI/UX Design)
+- Projects section with project cards
+- Contact information
+- Bottom Navigation Bar
+- Floating Action Button
+- Dark and Light Theme Toggle
+- Purple, Blue and Pink Gradient UI Design
+- Responsive and scrollable layout
 
-A few resources to get you started if this is your first Flutter project:
+### Technologies Used
+- Flutter
+- Dart
+- Material Design 3
+- Android Studio
+- Flutter Widgets
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### UI Components
+- Scaffold and AppBar
+- Container and Card
+- Column and Row
+- GridView and ListView
+- SingleChildScrollView
+- NavigationBar
+- FloatingActionButton
+- LinearGradient
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Developer Information
+- **Name:** AZEEM
+- **Profession:** Flutter Developer
+- **Email:** azeemjut7786@gmail.com
+
+### How to Run the Project
+
+1. Clone or download this repository.
+2. Open the project in Android Studio or VS Code.
+3. Run `flutter pub get`.
+4. Connect an Android device or emulator.
+5. Run `flutter run`.
+
+### Project Status
+Completed – Flutter Internship Task 5.
+
+---
+Developed by **AZEEM**
